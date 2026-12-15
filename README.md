@@ -4,7 +4,7 @@ Diagnose a `.env` file before it breaks your app. Zero dependencies,
 and **secret values are never printed** — only key names and line numbers.
 
 ```bash
-pip install envdoctor
+pip install envdoctor-py
 envdoctor              # checks ./.env
 envdoctor .env.production --example .env.example
 envdoctor --lang id    # report in Indonesian

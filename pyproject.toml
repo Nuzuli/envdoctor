@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "envdoctor"
+name = "envdoctor-py"
 version = "0.1.0"
 description = "Diagnose a .env file: duplicates, empty values, placeholders, missing keys. Zero dependencies, secrets never printed."
 readme = "README.md"
